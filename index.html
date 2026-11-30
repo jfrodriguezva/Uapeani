@@ -93,7 +93,7 @@ body {
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 <link rel="manifest" href="index.manifest.json">
-<style>#uap-carga{position:fixed;left:0;right:0;bottom:10%;text-align:center;color:#eadcc0;font:600 16px system-ui,sans-serif;z-index:20;text-shadow:0 1px 3px #000;pointer-events:none}</style>
+<script>/* R2.3 (2026-11-30): guarda index.wasm e index.pck por versión; un despliegue nuevo cambia la versión */if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('index.service.worker.js').catch(function(){})});</script><style>#uap-carga{position:fixed;left:0;right:0;bottom:10%;text-align:center;color:#eadcc0;font:600 16px system-ui,sans-serif;z-index:20;text-shadow:0 1px 3px #000;pointer-events:none}</style>
 <script>
 /* P14: debajo de la barra, cuanto falta y que la proxima vez abre del almacenamiento del navegador (PWA) */
 window.addEventListener('DOMContentLoaded', function () {
@@ -131,7 +131,7 @@ window.addEventListener('DOMContentLoaded', function () {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":44538264,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":40812340,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
