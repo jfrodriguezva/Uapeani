@@ -17,6 +17,10 @@ dirección oficial publicada por el autor.
 
 El software se ofrece "tal cual", sin garantías de ningún tipo.
 
+Excepción: los recursos de terceros que se nombran en los créditos del juego
+(motor Godot, fuentes tipográficas, modelos 3D y demás) conservan sus propias
+licencias (MIT, OFL, CC0, CC-BY u otras) y no quedan cubiertos por esta licencia.
+
 ---------------------------------------------------------------------------
 
 Copyright (c) 2026 Juan Francisco Rodriguez Vazquez. All rights reserved.
@@ -26,4 +30,8 @@ copied, modified, distributed, published, sold, decompiled or used to create
 derivative works without the prior written permission of the author. Playing
 it for personal, non-commercial use from the author's official address is
 the only permitted use.
+
+Exception: third-party assets named in the game credits (the Godot engine,
+fonts, 3D models and others) remain under their own licenses (MIT, OFL, CC0,
+CC-BY or others) and are not covered by this license.
 
